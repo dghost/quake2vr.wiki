@@ -14,16 +14,16 @@ In addition to the console commands, a variety of variables exist that can be us
 
 - `vr_aimmode` - Sets the current aim mode. Default is mode 6. Supported aim modes are:
 
-Mode | Description | Notes
- --- | --- | ---
-1 | Head aiming + mouse turning. |
-2 | Head aiming + mouse turning/pitch. <br> **Note:** This mode is mostly broken and does not work with multiplayer. | Remove in future release.
-3 | Mouse aiming. |
-4 | Mouse aiming + mouse pitch. <br> **Note:** This mode is mostly broken and does not work with multiplayer. | Remove in future release.
-5 | Partially decoupled view. <br> Aim confined to a deadzone on screen. | Equivalent to TF2/HL2 `vr_moveaim_mode 2`.
-6 | Decoupled view. <br> Aim is confined to a deadzone relative to body direction with moving to the horizontal edges turning the body. <br> Movement is in the view direction. | Equivalent to TF2/HL2 `vr_moveaim_mode 3`.
-7 | Decoupled view. <br> Aim is confined to a deadzone relative to body direction with moving to the horizontal edges turning the body. <br> Movement is in the aim direction. | Equivalent to TF2/HL2 `vr_moveaim_mode 4`.
-8 | Fully decoupled view/aim. <br> View is absolute - you must physically turn all the way around to look behind you. |
+Mode | Description
+ --- | --- 
+1 | Head aiming + mouse turning. 
+2 | Head aiming + mouse turning/pitch. <br> **Note:** This mode is mostly broken and does not work with multiplayer. It will likely be removed in a future release.
+3 | Mouse aiming. 
+4 | Mouse aiming + mouse pitch. <br> **Note:** This mode is mostly broken and does not work with multiplayer. It will likely be removed in a future release.
+5 | Partially decoupled view with aim confined to a deadzone on screen. <br> Equivalent to TF2/HL2 `vr_moveaim_mode 2`.
+6 | Decoupled view. <br> Aim is confined to a deadzone relative to body direction with moving to the horizontal edges turning the body. <br> Movement is in the view direction. <br> Equivalent to TF2/HL2 `vr_moveaim_mode 3`.
+7 | Decoupled view. <br> Aim is confined to a deadzone relative to body direction with moving to the horizontal edges turning the body. Movement is in the aim direction. <br> Equivalent to TF2/HL2 `vr_moveaim_mode 4`.
+8 | Fully decoupled view/aim. <br> View is absolute - you must physically turn all the way around to look behind you.
 
 - `vr_aimmode_deadzone_pitch` - Sets the vertical area of the mode 5/6/7 deadzone in degrees. Default is 60 degrees.
 - `vr_aimmode_deadzone_yaw` - Sets the horizontal area of the mode 5/6/7 deadzone in degrees. Default is 30 degrees.
