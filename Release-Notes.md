@@ -1,10 +1,10 @@
 ####Version 1.2.1
 Fixes:
--Fixed issue with head/neck model that could let you see through walls at oblique angles.
--Moved aim modes 1/3/5/6/7 to common code path.
--Aim modes 6/7 now behave more like HL2/TF2 aim modes 3/4.
--Aim mode 3 now lets the weapon return to center before mouse input affects view.
--Switching aim modes no longer messes up controls
+- Fixed issue with head/neck model that could let you see through walls at oblique angles.
+- Moved aim modes 1/3/5/6/7 to common code path.
+- Aim modes 6/7 now behave more like HL2/TF2 aim modes 3/4.
+- Aim mode 3 now lets the weapon return to center before mouse input affects view.
+- Switching aim modes no longer messes up controls
 
 ####Version 1.2
 New features:
