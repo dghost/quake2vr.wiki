@@ -13,10 +13,9 @@ New features:
     - Neck length can be adjusted with `vr_neckmodel_up`. Default is 0.232 meters.
     - Distance between spine and eyes can be adjusted with `vr_neckmodel_forward`. Default is 0.09 meters.
 - Added new aim modes.
-    - Aim mode 3 now requires the cursor be returned to the center of the screen before it rotates the view.
     - Aim modes 5 and 6 were consolidated into aim mode 5, and it has been updated to function more like HL2/TF2's `vr_moveaim_mode 2`. It features partially decoupled aiming within a deadzone that moves with the view.
     - Aim mode 6 is now an implementation of HL2/TF2's default `vr_moveaim_mode 3`. This decouples viewing from aiming horizontally but keeps aiming within a deadzone. Movement is always in the direction you are looking.
-    - Aim mode 7 is now an implementation of HL2/TF2's `vr_moveaim_mode 4`. This is identical to aim mode 6 except movement follows the aim direction.
+    - Aim mode 7 is now an implementation of HL2/TF2's `vr_moveaim_mode 4`. This is identical to aim mode 6 except movement is determined by `vr_viewmove`.
     - Aim mode 8 is now a fully decoupled aiming/view mode, with view being absolute direction. You have to physically turn around in order to look behind you.
 - Added support for separate horizontal and vertical deadzones.
     - `vr_aimmode_deadzone` has been replaced by `vr_aimmode_deadzone_pitch` and `vr_aimmode_deadzone_yaw` for vertical and horizontal movement respectively.
