@@ -16,6 +16,7 @@ In addition to the console commands, a variety of variables exist that can be us
 
 Mode | Description
  --- | --- 
+0 | No head tracking / default controls.
 1 | Head aiming + mouse turning. 
 2 | Head aiming + mouse turning/pitch. <br> **Note:** This mode is mostly broken and does not work with multiplayer. It will likely be removed in a future release.
 3 | Mouse aiming. 
