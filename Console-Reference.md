@@ -35,12 +35,13 @@ Mode | Description
 - `vr_hud_bounce_falloff` - Sets the approximate number of frames used to calculate the exponential moving average used for HUD counter-rotation. Default is 10, minimum is 0, maximum is 60.
 - `vr_hud_depth` - Sets the projected depth of the HUD and all 2D UI elements. Minimum is 0.25, maximum is 250. Default is 0.5. Units are approximately meters.
 - `vr_hud_fov` - Sets the horizontal field of view of the HUD. Default is 65 degrees.
-- `vr_hud_transparency` - Enables or disables transparency on the 2D UI elements. Default is disabled, set to 1 to enable.
+- `vr_hud_transparency` - Enables or disables transparency on the 2D UI elements. Default is enabled, set to 0 to disable.
 
 #### VR Properties
 
+- `vr_autoipd` - Enables use of HMD provided inter-pupillary distance. Default is enabled, set to 0 to use value of `vr_ipd` instead.
 - `vr_fov_scale` - Allows manual adjustment of the FOV. Default is 1.0 (no scaling), minimum is 0.5, maximum is 2.0. 
-- `vr_ipd` - Set the prefered inter-pupillary distance in millimeters. Default is the value set in your user profile, or 64mm if not set.
+- `vr_ipd` - Set the custom inter-pupillary distance in millimeters. Requires `vr_autoipd` to be disabled to take effect. Default is the value provided by your HMD.
 - `vr_neckmodel` - Enables or disables the head/neck model. Default is enabled, set to 0 to disable.
 - `vr_neckmodel_forward` - Sets the forward distance from the spine to the eyes in meters. Default is 0.09 meters.
 - `vr_neckmodel_up` - Sets the vertical length of the neck in meters. Default is 0.232 meters.
@@ -49,17 +50,38 @@ Mode | Description
 #### System
 
 - `vr_autoenable` - Automatically enable the Rift when possible.
-- `vr_motionprediction` - Sets the amount of time used for motion prediction. Set to zero to disable, maximum time is 75ms. Default is 40ms.
 - `vr_nosleep` - Prevents yielding while waiting to improve performance. Default is enabled, set to 0 to disable.
+- `vr_antialias` - Enables antialiasing support. Default is disabled, and a value of 1 enables 2xFSAA by doubling the back-buffer resolution.
 
 #### Oculus Rift Specific
 
+- `vr_ovr_autolensdistance` - Enables using the libOVR provided lens separation distance. Enabled by default, set to 0 to use the value of `vr_ovr_lensdistance` instead.
+- `vr_ovr_autoscale` - Enables auto-calculating the distortion scale factor. Setting it to a value of 0 uses the value of `vr_ovr_scale`, a value of 1 scales the view to the closest screen edge, and a value of 2 scales to the furthest screen edge. Default is a value of 2.
+- `vr_ovr_bicubic` - Enables or disables bicubic filtering in the distortion shader. Default is enabled, set to 0 to disable.
 - `vr_ovr_chromatic` - Enables or disables chromatic aberration correction. Default is enabled, set to 0 to disable.
-- `vr_ovr_debug` - Enables a debug mode that force enables Oculus Rift support even if the device fails. Default is disabled, and to enable it you must launch the game with `+set vr_ovr_debug 1` added to the command line.
+- `vr_ovr_debug` - Enables a debug mode that force enables Oculus Rift support even if the device fails. Default is disabled, set to 1 to provide emulated DK1 support and 2 to provide emulated DK HD support.
+- `vr_ovr_distortion` - Enables or disables distortion shader. Default is enabled, set to 0 to disable.
 - `vr_ovr_driftcorrection` - Enables or disables magnetic drift correction. If available it will use the calibration information set in your user profile, otherwise it will perform an automatic calibration. Default is enabled, set to 1 to enable.
-- `vr_ovr_scale` - Sets the distortion compensation scaling factor. Values between 1.0 and 2.0 inclusive are valid, and values below 1.0 sets it to scale to the edge of the screen.
+- `vr_ovr_lensdistance` - Sets a custom lens separation distance in mm. `vr_ovr_autolensdistance` must be disabled for this to take effect. Default is the libOVR provided value.
+- `vr_ovr_prediction` - Sets the amount of time used for motion prediction. Set to zero to disable, maximum time is 75ms. Default is 40ms.
+- `vr_ovr_scale` - Sets a custom distortion compensation scaling factor. `vr_ovr_autoscale` must be disabled for this to take effect. Values between 1.0 and 2.0 inclusive are valid.
+
+#### Xbox 360 Controller Related
+
+- `xbox_usernum` - Forces the use of a specific controller. Set to 1-4 to force a specific, or 0 to use the first available controller.
+- `xbox_stick_mode` - Sets which thumb stick layout to use. Default is 0, which uses left stick move and right stick view, and set to 1 to swap.
+- `xbox_stick_toggle` - Enables thumb stick presses toggling the associated action. Default is 0, set to 1 to enable.
+- `xbox_trigger_threshold` - Sets the threshold used to activate a trigger press. Default is 0.12, and it can be set to anywhere between 0.04 and 0.96.
+- `xbox_pitch_sensitivity ` - Sets the vertical look sensitivity. Can be set from 1.0 to 4.0, with a default of 1.75.
+- `xbox_yaw_sensitivity` - Sets the horizontal look sensitivity. Can be set from 1.0 to 4.0, with a default of 1.75.
 
 #### Non-VR specific
 
 - `hand` - Sets the hand that the player holds the weapon in. Default is 0, which is right handed, but also supports 1 (left handed) and 2 (no view weapon).
 - `gun_z` - Adjusts the distance from the player that the view model is drawn at. Default is 0, negative values are closer, positive values are further.
+- `m_pitch` - Sets the vertical look speed for the mouse. Set to a negative number to invert y-axis of the mouse, joystick and Xbox 360 Controller. Default is 0.022.
+- `cl_pitchspeed` - Sets the maximum vertical view movement speed. Default is 150.
+- `cl_yawspeed` - Sets the maximum horizontal view movement speed. Default is 140.
+- `cl_forwardspeed` - Sets the maximum forward player movement speed when walking. Default is 200.
+- `cl_sidespeed` - Sets the maximum sideways player movement speed when walking. Default is 200.
+- `cl_upspeed` - Sets the maximum up/down player movement speed when walking. Default is 200.
