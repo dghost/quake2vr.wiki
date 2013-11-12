@@ -4,7 +4,7 @@ New features:
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
 - Added supersampling support for VR mode.
 - Added bicubic filtering for Oculus Rift distortion shader.
-- Added support for the Oculus latency Tester when the OVR Debug Mode is enabled
+- Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
 - Added support for the Rift HD DK1 to the OVR Debug Mode
 - Added support for specifying custom lens separation distances for the Oculus Rift
 
@@ -13,6 +13,8 @@ Fixes:
 - Fixed issues with crosshair scaling improperly
 - Fixed an issue with internal handling of angles past clamped tolerances
 - Fixed an issue where angle clamping wasn't being performed as constant time operation
+- Fixed the player model rendering wrong on player configuration screen when set to left handed
+- Fixed player configuration screen not saving settings
 
 Changes:
 - Renamed RiftQuake II -> Quake II VR
@@ -27,6 +29,7 @@ Changes:
 - Removed legacy controller configuration options from Options->Controls
 - Removed 4:3 resolutions from video configuration menu (can still be set manually)
 - Removed resolutions < 720p from video configuration menu (can still be set manually)
+- Removed dead code related to Windows 9x, Solaris, and DEC Alpha
 
 ####Version 1.2.1
 Fixes:
