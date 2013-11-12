@@ -13,8 +13,8 @@ Fixes:
 - Fixed issues with crosshair scaling improperly
 - Fixed an issue with internal handling of angles past clamped tolerances
 - Fixed an issue where angle clamping wasn't being performed as constant time operation
-- Fixed the player model rendering wrong on player configuration screen when set to left handed
-- Fixed player configuration screen not saving settings
+- Fixed an issue where the player model rendered wrong on the player configuration screen
+- Fixed an issue where the player configuration screen would not save settings
 
 Changes:
 - Renamed RiftQuake II -> Quake II VR
@@ -22,7 +22,7 @@ Changes:
 - Improved robustness of Oculus Rift handling
 - Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor.
 - Removed automatic magnetic drift correction calibration (required by libOVR 0.2.5)
-- Renamed `vr_motionprediction` to `vr_ovr_motionprediction`
+- Renamed `vr_motionprediction` to `vr_ovr_prediction`
 - Tweaked compiler optimizations to improve performance
 - Removed support for versions of Windows prior to XP (required by Xinput)
 - Switched to enumerating GL_EXT_shaderobjects and GL_EXT_packed_depth_stencil instead of GL_ARB_shaderobjects to improve compatibility with pre-OpenGL 3.0 hardware.
