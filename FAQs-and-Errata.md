@@ -17,7 +17,7 @@ That said - I would ideally love to support either, and would be more than happy
 
 Sure! Email me about it and I'll see what I can do.
 
-##### Can you add feature `xyz`?
+##### Can you add a feature?
 
 Possibly. Email me about it and I'll see what I can do. Right now my schedule is pretty full, but I'll see what I can do.
 
