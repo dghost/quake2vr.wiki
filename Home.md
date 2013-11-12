@@ -34,7 +34,7 @@ You can alternately just copy the contents of the extracted `Quake2-Rift` direct
 
 If your Oculus Rift is connected and powered on it will enable support automatically at launch, but you can also enable Rift support by accessing the console using ~ and entering `vr_enable`. When it initializes it will attempt to locate the display that the Rift is configured as and use it, but if that fails it will default to the primary monitor.
 
-As this is based on KMQuake II, it supports a large selection of advanced graphical settings and add-on's. I am mirroring a package with [Jim Waurzyniak's high resolution texture pack](http://www-personal.umich.edu/~jimw/q2/) and I highly recommend turning on some of the advanced video options, but if you want a relatively pure experience the defaults settings work very well.
+As this is based on KMQuake II, it supports a large selection of advanced graphical settings and add-on's. I am mirroring a package with Jim Waurzyniak's high resolution texture pack and I highly recommend turning on some of the advanced video options, but if you want a relatively pure experience the defaults settings work very well.
 
 ####Acknowledgements:
 
@@ -43,6 +43,6 @@ Thanks go out to:
 - id Software, for releasing such an awesome game 16 years ago and then being generous enough to release the source code to the community.
 - Knightmare and [KMQuake II](http://www.markshan.com/knightmare/). The general cleanliness of the code base and significant graphical upgrades responsible for this turning out as well as it did.
 - [Dominic Szablewski](https://github.com/phoboslab) and [John Marshall](https://github.com/swax) for their work on RiftQuake. It served as the basis for this project, and in some places their code remains.
-- Jim Waurzyniak for taking the time and effort to host a collection of [high-resolution assets for Quake II](http://www-personal.umich.edu/~jimw/q2/).
+- Jim Waurzyniak for taking the time and effort to collect and host a collection of high-resolution assets for Quake II.
 - [Isla S.](http://islaes.com/) for the idea of applying counter-rotation to the HUD to help reduce nausea.
 - Karl B. for reporting bugs in multiplayer.
