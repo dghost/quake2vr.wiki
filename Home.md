@@ -1,6 +1,6 @@
 This is a Quake II engine mod to add full support for the Oculus Rift. 
 
-This mod is based on [KMQuake II](http://www.markshan.com/knightmare/) and incorporates work from [RiftQuake](https://github.com/phoboslab/Quakespasm-Rift/). A detailed change log can be found [in the wiki](https://github.com/dghost/Quake2VR/wiki/Changelog).
+This mod is a fork of [KMQuake II](http://www.markshan.com/knightmare/) and incorporates work from [RiftQuake](https://github.com/phoboslab/Quakespasm-Rift/). A detailed change log can be found [in the wiki](https://github.com/dghost/Quake2VR/wiki/Changelog).
 
 ####Requirements:
 - Full version of [Quake II](http://store.steampowered.com/app/2320/)
