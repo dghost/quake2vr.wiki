@@ -23,12 +23,11 @@ Changes:
 - Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor.
 - Removed automatic magnetic drift correction calibration (required by libOVR 0.2.5)
 - Renamed `vr_motionprediction` to `vr_ovr_prediction`
+- Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height`.
 - Tweaked compiler optimizations to improve performance
 - Removed support for versions of Windows prior to XP (required by Xinput)
 - Switched to enumerating GL_EXT_shaderobjects and GL_EXT_packed_depth_stencil instead of GL_ARB_shaderobjects to improve compatibility with pre-OpenGL 3.0 hardware.
 - Removed legacy controller configuration options from Options->Controls
-- Removed 4:3 resolutions from video configuration menu (can still be set manually)
-- Removed resolutions < 720p from video configuration menu (can still be set manually)
 - Removed dead code related to Windows 9x, Solaris, and DEC Alpha
 
 ####Version 1.2.1
