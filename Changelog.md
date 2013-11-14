@@ -24,6 +24,7 @@ Changes:
 - Removed automatic magnetic drift correction calibration (required by libOVR 0.2.5)
 - Renamed `vr_motionprediction` to `vr_ovr_prediction`
 - Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height`
+- Added r_drawnullmodel to toggle drawing of coordinate axis for null or missing objects
 - Tweaked compiler optimizations to improve performance
 - Removed support for versions of Windows prior to XP (required by Xinput)
 - Switched to enumerating GL_EXT_shaderobjects and GL_EXT_packed_depth_stencil instead of GL_ARB_shaderobjects to improve compatibility with pre-OpenGL 3.0 hardware.
