@@ -2,10 +2,10 @@
 New features:
 - Configuration menus for all VR related properties (Options->Virtual Reality)
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
-- Added supersampling support for VR mode.
+- Added 2xSSAA support for VR mode.
 - Added bicubic filtering for Oculus Rift distortion shader.
 - Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
-- Added support for the Rift HD DK1 to the OVR Debug Mode
+- Added emulation for the both the HD DK1 and DK1 to the OVR Debug Mode
 - Added support for specifying custom lens separation distances for the Oculus Rift
 
 Fixes:
@@ -17,19 +17,20 @@ Fixes:
 - Fixed an issue where the player configuration screen would not save settings
 
 Changes:
-- Renamed RiftQuake II -> Quake II VR
 - Updated to libOVR 0.2.5
 - Improved robustness of Oculus Rift handling
 - Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor
 - Removed automatic magnetic drift correction calibration (required by libOVR 0.2.5)
 - Renamed `vr_motionprediction` to `vr_ovr_prediction`
 - Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height`
+- Replaced `in_joystick` with `in_controller` - set to 1 for Xbox, 2 for Joystick, 0 to disable both.
 - Added `r_drawnullmodel` to toggle drawing of coordinate axis for null or missing objects
 - Tweaked compiler optimizations to improve performance
 - Removed support for versions of Windows prior to XP (required by Xinput)
 - Switched to enumerating GL_EXT_shaderobjects and GL_EXT_packed_depth_stencil instead of GL_ARB_shaderobjects to improve compatibility with pre-OpenGL 3.0 hardware.
 - Removed legacy controller configuration options from Options->Controls
 - Removed dead code related to Windows 9x, Solaris, and DEC Alpha
+- Started renaming RiftQuake II -> Quake II VR
 
 ####Version 1.2.1
 Fixes:
