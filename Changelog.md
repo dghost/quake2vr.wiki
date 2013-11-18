@@ -2,11 +2,14 @@
 New features:
 - Configuration menus for all VR related properties (Options->Virtual Reality)
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
-- Added 2xSSAA support for VR mode.
-- Added bicubic filtering for Oculus Rift distortion shader.
+- Added 2xSSAA support for VR mode (Options->Virtual Reality->Advanced).
+- Added bicubic filtering for Oculus Rift distortion shader (Options->Virtual Reality->Oculus Rift).
 - Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
 - Added emulation for the both the HD DK1 and DK1 to the OVR Debug Mode
-- Added support for specifying custom lens separation distances for the Oculus Rift
+- Added `vr_autoipd` to control whether it auto-configures IPD or uses value of `vr_ipd`
+- Added support for specifying custom lens separation distances for the Oculus Rift via `vr_ovr_lensdistance`
+- Added `vr_ovr_autolensdistance` to control if it auto-configure LSD or uses value of `vr_ovr_lensdistance`
+- Added `vr_ovr_autoscale` to control if it scales distorted image to the outer edge (default), inner edge, or uses the value of `vr_ovr_scale`.
 
 Fixes:
 - Fixed issue with HUD transparency
