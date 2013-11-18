@@ -25,7 +25,7 @@ Changes:
 - Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor
 - Removed automatic magnetic drift correction calibration (required by libOVR 0.2.5)
 - Renamed `vr_motionprediction` to `vr_ovr_prediction`
-- Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height`
+- Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height` (required for support for future HMDs)
 - Replaced `in_joystick` with `in_controller` - set to 1 for Xbox, 2 for Joystick, 0 to disable both.
 - Added `r_drawnullmodel` to toggle drawing of coordinate axis for null or missing objects
 - Tweaked compiler optimizations to improve performance
