@@ -2,16 +2,18 @@
 Note: For this release I had to make changes to how I packaged both the releases and the extras package. It shouldn't cause problems, but if it does I recommend setting up a clean install.
 
 New features:
-- Configuration menus for all VR related properties (Options->Virtual Reality)
-- Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
-- Added fake 4xSSAA (2x back-buffer scaling) support for VR mode (Options->Virtual Reality->Advanced).
-- Added bicubic filtering for Oculus Rift distortion shader (Options->Virtual Reality->Oculus Rift).
-- Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
-- Added emulation for the both the HD DK1 and DK1 to the OVR Debug Mode
-- Added `vr_autoipd` to control whether it auto-configures IPD or uses value of `vr_ipd`
-- Added support for specifying custom lens separation distances for the Oculus Rift via `vr_ovr_lensdistance`
-- Added `vr_ovr_autolensdistance` to control if it auto-configure LSD or uses value of `vr_ovr_lensdistance`
-- Added `vr_ovr_autoscale` to control if it scales distorted image to the outer edge (default), inner edge, or uses the value of `vr_ovr_scale`.
+- Configuration menus for all VR related properties under Options->Virtual Reality
+- Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in the controls menu
+- VR mode rendering improvements:
+    - Added fake 4xSSAA support
+    - Added bicubic filtering for Oculus Rift distortion shader
+    - Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
+    - Added emulation for the both the HD DK1 and DK1 to the OVR Debug Mode
+- Added cvar's to explicitly control auto-configuration of properties:
+    - Added `vr_autoipd` to control whether it auto-configures IPD or uses value of `vr_ipd`
+    - Added support for specifying custom lens separation distances for the Oculus Rift via `vr_ovr_lensdistance`
+    - Added `vr_ovr_autolensdistance` to control if it auto-configure LSD or uses value of `vr_ovr_lensdistance`
+    - Added `vr_ovr_autoscale` to control if it scales distorted image to the outer edge (default), inner edge, or uses the value of `vr_ovr_scale`.
 
 Fixes:
 - Fixed issue with HUD transparency
@@ -22,11 +24,13 @@ Fixes:
 - Fixed an issue where the player configuration screen would not save settings
 
 Changes:
-- Updated to libOVR 0.2.5
-- Improved robustness of Oculus Rift handling
-- Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor
-- Removed automatic magnetic calibration (required by libOVR 0.2.5)
-- Renamed `vr_motionprediction` to `vr_ovr_prediction`
+- Updates for the Oculus Rift:
+    - Updated to libOVR 0.2.5
+    - Improved robustness of Oculus Rift handling
+    - Allow enabling of VR mode even if an Oculus Rift doesn't have a connected sensor
+    - Removed automatic magnetic calibration (required by libOVR 0.2.5)
+    - Renamed `vr_motionprediction` to `vr_ovr_prediction`
+- Updated VR HUD defaults for legibility and enabled transparency by default
 - Replaced fixed video modes via `r_mode` with explicit mode setting using `r_width` and `r_height` (required for support for future HMDs)
 - Replaced `in_joystick` with `in_controller` - set to 1 for Xbox, 2 for Joystick, 0 to disable both.
 - Added `r_drawnullmodel` to toggle drawing of coordinate axis for null or missing objects
