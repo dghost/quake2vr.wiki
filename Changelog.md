@@ -2,7 +2,7 @@
 New features:
 - Configuration menus for all VR related properties (Options->Virtual Reality)
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
-- Added 2xSSAA support for VR mode (Options->Virtual Reality->Advanced).
+- Added fake 4xSSAA (2x back-buffer scaling) support for VR mode (Options->Virtual Reality->Advanced).
 - Added bicubic filtering for Oculus Rift distortion shader (Options->Virtual Reality->Oculus Rift).
 - Added support for the Oculus Latency Tester when the OVR Debug Mode is enabled
 - Added emulation for the both the HD DK1 and DK1 to the OVR Debug Mode
