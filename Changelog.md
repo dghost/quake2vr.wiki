@@ -1,4 +1,6 @@
 ####Version 1.3
+Note: For this release I had to make changes to how I packaged both the releases and the extras package. It shouldn't cause problems, but if it does I recommend setting up a clean install.
+
 New features:
 - Configuration menus for all VR related properties (Options->Virtual Reality)
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
