@@ -1,4 +1,4 @@
-####Version 1.3 (Draft)
+####Version 1.3
 New features:
 - Configuration menus for all VR related properties (Options->Virtual Reality)
 - Support for Xbox 360 Controllers and Xinput compatible gamepads, configurable in Options->Controls.
