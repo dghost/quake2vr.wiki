@@ -1,10 +1,17 @@
 ####Frequently Asked Questions
 
+##### Help, I'm trying to use Q2VR with FreePIE, but I can't get head tracking to work!
+
+At this time, libOVR doesn't allow two different programs to access the tracking sensor. If your FreePIE script is trying to access the Oculus Rift, or contains comments that do, Q2VR will not be able to access head tracking. Removing all references - even comments - to Oculus Rift related functions from your FreePIE script should make things work correctly.
+
+##### I'm trying to run it at 1440x900 or 1680x1050 but it looks wrong when using the Oculus Rift!
+
+The Oculus Rift DK1 doesn't properly support these resolutions. The recommended fix is either to run it at 1280x800 or 1920x1080, or to turn GPU scaling in your video card's configuration utility.
+
 ##### The view models appear too large. Can you fix them?
 Unfortunately, this would require manually scaling/adjusting the meshes. As I'm not an artist and lack the skill to re-model a fairly significant amount of the game this is probably not going to get fixed any time soon.
 
 That said, if you are an artist and would like to undertake such a thing, feel free to email me about it.
-
 
 ##### Do you have any plans to support Linux or OS X?
 This answer has two parts:
