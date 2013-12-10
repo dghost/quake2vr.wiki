@@ -1,3 +1,21 @@
+####Version 1.3.1
+New features:
+- Added option to disable use of auto-calculated FOV
+- Added lower sensitivity options for the Xbox 360 controllers
+- Added linear exponential smoothing for HUD bounce falloff
+- Added option to select HUD bounce falloff smoothing algorithm
+
+Fixes:
+- Pausing the game no longer causes loss of control over the view
+- Restored pausing the game when a menu is up
+- Fixed issues that could cause a crash on disabling VR mode
+
+Changes:
+- Removed pretty loading screens in favor of stock Quake II loading screen
+- Removed the launch console
+- Updated 4x FSAA
+- Tweaked defaults
+
 ####Version 1.3
 Note: For this release I had to make changes to how I packaged both the releases and the extras package. It shouldn't cause problems, but if it does I recommend setting up a clean install.
 
