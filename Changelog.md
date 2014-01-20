@@ -2,30 +2,44 @@
 Major changes:
 - Moved to Q2VR naming scheme for all files
 - Now requires OpenGL 2.0 to run, even when not using VR mode
-- Back ported changes from KMQuake II v0.20 Update 6
 - Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
-- Added menu option for aiming laser
-- Moved adaptive vsync option to dedicated menu item
-- Moved OVR Latency Tester support to dedicated cvar/menu item
+- Backported KMQuake II v0.20 Update 6 (see below for changes)
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
-- Fixed issues in the load/save game menu
+- Fixed screen shot issues with the load/save game menus
 - Fixed crashes that occurred under some conditions when setting custom lens separation distances
-- Fixed crashing error related to bloom support
+- Fixed crashing related to bloom support
 - No longer attempt to enumerate OVR devices every frame if one is not connected.
 
 Changes:
 - Removed support for OpenGL Mini Drivers
 - Moved to using GLEW for standardized OpenGL initialization
 - Added an experimental build configuration that builds against Regal
-- Significant cleanup of the renderer to remove pre-GL 2.0 code
-- Removed cruft associated with long-dead vendors and vendor specific extensions
+- Significant cleanup of the renderer to remove pre-GL 2.0 vendor specific extensions
+- Removed cruft associated with long dead GPU vendors
 - Added preliminary engine support for position-tracked HMD's
 - Abstracted the device specific VR render path to support future HMDs
-- Moved to using VS2012 and Xinput 9.1.0
+- Moved to using VS2012 as base platform
+- Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
-- Moved OVR Latency Tester support to `vr_ovr_latencytest`
+- Moved adaptive vsync option to dedicated menu item
+- Moved OVR Latency Tester to a dedicated option
+- Added menu option for the (broken) aiming laser that has existed since 1.0
+
+Changes from KMQuake II v0.20 Update 6:
+- Better scaling of UI elements on the HUD
+- Support for high-resolution menu graphics
+- New cursor on the main menu
+- Higher resolution HUD icons
+- More impact decals
+- Load time optimizations
+- Load screen progress indicator
+- Fix for save games in baseq2 being visible when using a different game dir
+- Support longer file paths
+- Reduce stutter when opening save/log game menus
+- Downsample save game screenshots to nearest power of two
+- Better bloom defaults
 
 ####Version 1.3.1
 New features:
