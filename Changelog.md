@@ -1,7 +1,7 @@
 ####Version 2.0.0 (Draft)
 Major changes:
 - Moved to Q2VR naming scheme for all files
-- Now requires OpenGL 2.1 to run, even when not using VR mode
+- Now requires OpenGL 2.0 to run, even when not using VR mode
 - Back ported changes from KMQuake II v0.20 Update 6
 - Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
 - Added menu option for aiming laser
