@@ -4,8 +4,11 @@ This mod is a fork of [KMQuake II](http://www.markshan.com/knightmare/) and inco
 
 ####Requirements:
 - Full version of [Quake II](http://store.steampowered.com/app/2320/)
-- Windows
-- Oculus Rift
+- Windows Vista or higher
+- Video card that supports OpenGL 2.0
+- VR support has the following requirements:
+  - Video card must support EXT_framebuffer_object and EXT_packed_depth_stencil
+  - Compatible HMD
 
 ####Downloads:
 - Playable shareware Quake II VR package (43MB): [Download 1](http://dgho.st/aK2e) [Download 2](https://docs.google.com/uc?export=download&id=0B3vzoY9q6d-wQ1BSTnltb0lnZVU)
