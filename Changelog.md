@@ -1,3 +1,32 @@
+####Version 2.0.0 (Draft)
+Major changes:
+- Moved to Q2VR naming scheme for all files
+- Now requires OpenGL 2.1 to run, even when not using VR mode
+- Back ported changes from KMQuake II v0.20 Update 6
+- Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
+- Added menu option for aiming laser
+- Moved adaptive vsync option to dedicated menu item
+- Moved OVR Latency Tester support to dedicated cvar/menu item
+
+Fixes:
+- Fixed incorrect parameters with emulated HD DK settings
+- Fixed issues in the load/save game menu
+- Fixed crashes that occurred under some conditions when setting custom lens separation distances
+- Fixed crashing error related to bloom support
+- No longer attempt to enumerate OVR devices every frame if one is not connected.
+
+Changes:
+- Removed support for OpenGL Mini Drivers
+- Moved to using GLEW for standardized OpenGL initialization
+- Added an experimental build configuration that builds against Regal
+- Significant cleanup of the renderer to remove pre-GL 2.0 code
+- Removed cruft associated with long-dead vendors and vendor specific extensions
+- Added preliminary engine support for position-tracked HMD's
+- Abstracted the device specific VR render path to support future HMDs
+- Moved to using VS2012 and Xinput 9.1.0
+- Added mission pack game .dll source to the repo for future builds
+- Moved OVR Latency Tester support to `vr_ovr_latencytest`
+
 ####Version 1.3.1
 New features:
 - Added option to disable use of auto-calculated FOV
