@@ -1,33 +1,41 @@
 ####Version 2.0.0 (Draft)
 Major changes:
 - Moved to Q2VR naming scheme for all files
+  - Executable is now `quake2vr.exe`
+  - Game .dll's are now `vrgamex86.dll`
+  - Will fall back on `kmq2gamex86.dll` if `vrgamex86.dll` is not found
+  - Configuration file is now `vrconfig.cfg`
+  - Save game directory is now `vrsave<n>`
 - Now requires OpenGL 2.0 to run, even when not using VR mode
-- Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
+
+New features:
+- Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
+- Added menu option for the (broken) aiming laser that has existed since 1.0
+- Added dedicated option for adaptive vsync (enabled by default)
+- Added dedicated option for Oculus Latency Tester support (disabled by default)
+- Added preliminary support for position-tracked HMDs
+- Added experimental support for building using Regal
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
 - Fixed screen shot issues with the load/save game menus
 - Fixed crashes that occurred under some conditions when setting custom lens separation distances
 - Fixed crashing related to bloom support
-- No longer attempt to enumerate OVR devices every frame if one is not connected.
+- No longer attempt to enumerate OVR devices every frame if one is not connected
 
 Changes:
-- Removed support for OpenGL Mini Drivers
-- Moved to using GLEW for standardized OpenGL initialization
-- Added an experimental build configuration that builds against Regal
+- Refactored VR render path to better support future non-Oculus HMDs
+- Removed support for OpenGL mini drivers
+- Moved to using GLEW for standardized cross-platform OpenGL initialization
 - Significant cleanup of the renderer to remove pre-GL 2.0 vendor specific extensions
 - Removed cruft associated with long dead GPU vendors
-- Added preliminary engine support for position-tracked HMD's
-- Abstracted the device specific VR render path to support future HMDs
 - Moved to using VS2012 as base platform
 - Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
-- Moved adaptive vsync option to dedicated menu item
-- Moved OVR Latency Tester to a dedicated option
-- Added menu option for the (broken) aiming laser that has existed since 1.0
 
 Changes from KMQuake II v0.20 Update 6:
+- New `writeconfig` command
 - Better scaling of UI elements on the HUD
 - Support for high-resolution menu graphics
 - New cursor on the main menu
