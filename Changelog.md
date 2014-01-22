@@ -33,6 +33,7 @@ Changes:
 - Moved to using VS2012 as base platform
 - Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
+- Default FPS cap increased to 120fps
 
 Changes from KMQuake II v0.20 Update 6:
 - New `writeconfig` command
