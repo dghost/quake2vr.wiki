@@ -16,6 +16,9 @@ New features:
 - Added dedicated option for Oculus Latency Tester support (disabled by default)
 - Added preliminary support for position-tracked HMDs
 - Added experimental support for building using Regal
+- Brought back Quake II railgun effect
+- Shader antialiasing modes are no longer VR specific
+- Oculus Latency Tester now works with distortion disabled
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
@@ -33,7 +36,14 @@ Changes:
 - Moved to using VS2012 as base platform
 - Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
-- Default FPS cap increased to 120fps
+- Default FPS cap increased to 150fps
+- Replaced all ARB Assembly language shaders with GLSL shaders
+- Merged vr_hud_bounce_mode into vr_hud_bounce and simplified menu options
+- Simplified Vsync options
+- Simplified rail gun effect options
+- Replaced r_pixel_shader_warp and r_caustics with r_waterquality 
+- Removed software caustic effect entirely
+- Simplified warp effect options in the advanced video menu
 
 Changes from KMQuake II v0.20 Update 6:
 - New `writeconfig` command
