@@ -10,15 +10,14 @@ Major changes:
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
 
 New features:
-- Added support for synchronizing the GPU prior to input handling (`r_fencesync`)
+- Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
 - Added menu option for the (broken) aiming laser that has existed since 1.0
-- Added dedicated option for adaptive vsync (enabled by default)
-- Added dedicated option for Oculus Latency Tester support (disabled by default)
+- Added standalone option for adaptive vsync (disabled by default and currently for AMD video cards)
+- Oculus Latency Tester now has a dedicated option (disabled by default
 - Added preliminary support for position-tracked HMDs
-- Added experimental support for building using Regal
-- Brought back Quake II railgun effect
-- Shader antialiasing modes are no longer VR specific
-- Oculus Latency Tester now works with distortion disabled
+- Added experimental support for building against Regal
+- Brought back original Quake II railgun effect
+- Shader-based antialiasing is now available game-wide
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
@@ -33,10 +32,12 @@ Changes:
 - Moved to using GLEW for standardized cross-platform OpenGL initialization
 - Significant cleanup of the renderer to remove pre-GL 2.0 vendor specific extensions
 - Removed cruft associated with long dead GPU vendors
+- Removed cruft associated with deprecated features
 - Moved to using VS2012 as base platform
 - Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
-- Default FPS cap increased to 150fps
+- Oculus Latency Tester now works with distortion disabled
+- Default FPS cap increased to 150fps for future HMD support
 - Replaced all ARB Assembly language shaders with GLSL shaders
 - Merged vr_hud_bounce_mode into vr_hud_bounce and simplified menu options
 - Simplified Vsync options
@@ -44,6 +45,9 @@ Changes:
 - Replaced r_pixel_shader_warp and r_caustics with r_waterquality 
 - Removed software caustic effect entirely
 - Simplified warp effect options in the advanced video menu
+- Tuned defaults to more closely match stock Quake II
+- Eliminated separate vr_hud_bounce_mode option and made it part of vr_hud_bounce
+- Replaced bicubic distortion filtering option with bspline bilinear
 
 Changes from KMQuake II v0.20 Update 6:
 - New `writeconfig` command
@@ -53,7 +57,7 @@ Changes from KMQuake II v0.20 Update 6:
 - Higher resolution HUD icons
 - More impact decals
 - Load time optimizations
-- Load screen progress indicator
+- Improved load screen progress indicator
 - Fix for save games in baseq2 being visible when using a different game dir
 - Support longer file paths
 - Reduce stutter when opening save/log game menus
