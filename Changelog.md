@@ -9,7 +9,7 @@ Major changes:
 - Now requires OpenGL 2.0 to run, even when not using VR mode
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
 
-New features:
+Improvements:
 - Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
 - Added menu option for the (broken) aiming laser that has existed since 1.0
 - Added standalone option for adaptive vsync (disabled by default and currently for AMD video cards)
@@ -17,7 +17,13 @@ New features:
 - Added preliminary support for position-tracked HMDs
 - Added experimental support for building against Regal
 - Brought back original Quake II railgun effect
+- Improved modern railgun effects and added Quake III style core + particle trail
 - Shader-based antialiasing is now available game-wide
+- Oculus Latency Tester now works with distortion disabed
+- Replaced bicubic distortion filtering option with bspline bilinear
+- Improved gamma ramp calculation and added more granular brightness options
+- Simplified various menus by removing unnecessary/esoteric menu items
+- Tuned defaults to more closely match stock Quake II
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
@@ -25,29 +31,25 @@ Fixes:
 - Fixed crashes that occurred under some conditions when setting custom lens separation distances
 - Fixed crashing related to bloom support
 - No longer attempt to enumerate OVR devices every frame if one is not connected
+- No longer equip "no weapon" when cycling weapons
+- No longer print messages related to being out of ammo when cycling weapons
+- Adaptive Vsync is disabled on AMD drivers to prevent display corruption
+- Fixed menus behaving incorrectly while in a demo
 
 Changes:
 - Refactored VR render path to better support future non-Oculus HMDs
 - Removed support for OpenGL mini drivers
 - Moved to using GLEW for standardized cross-platform OpenGL initialization
-- Significant cleanup of the renderer to remove pre-GL 2.0 vendor specific extensions
-- Removed cruft associated with long dead GPU vendors
-- Removed cruft associated with deprecated features
+- Significant cleanup of the renderer to remove pre-GL 2.0 extensions + cruft
 - Moved to using VS2012 as base platform
 - Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
 - Added mission pack game .dll source to the repo for future builds
-- Oculus Latency Tester now works with distortion disabled
 - Default FPS cap increased to 150fps for future HMD support
 - Replaced all ARB Assembly language shaders with GLSL shaders
-- Merged vr_hud_bounce_mode into vr_hud_bounce and simplified menu options
-- Simplified Vsync options
-- Simplified rail gun effect options
-- Replaced r_pixel_shader_warp and r_caustics with r_waterquality 
-- Removed software caustic effect entirely
-- Simplified warp effect options in the advanced video menu
-- Tuned defaults to more closely match stock Quake II
-- Eliminated separate vr_hud_bounce_mode option and made it part of vr_hud_bounce
-- Replaced bicubic distortion filtering option with bspline bilinear
+- Merged `vr_hud_bounce_mode` into `vr_hud_bounce`
+- Removed software caustic effect and replaced `r_pixel_shader_warp` and `r_caustics` with `r_waterquality` 
+- Eliminated separate `vr_hud_bounce_mode` option and made it part of `vr_hud_bounce`
+- Renamed `vid_gamma` to `r_gamma` to avoid initializing with bad values
 
 Changes from KMQuake II v0.20 Update 6:
 - New `writeconfig` command
