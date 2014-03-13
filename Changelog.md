@@ -17,7 +17,7 @@ Improvements:
   - More robust display handling and brightness adjustment
 - Renderer improvements:
   - Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
-  - Added standalone cvar for adaptive vsync (disabled by default and currently for AMD video cards)
+  - Added standalone cvar for adaptive vsync (disabled for AMD video cards due to display corruption issues)
   - Shader-based antialiasing is now available game-wide
   - Significant cleanup of video menu options
   - Tuned defaults to more closely match stock Quake II
