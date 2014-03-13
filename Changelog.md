@@ -6,24 +6,32 @@ Major changes:
   - Will fall back on `kmq2gamex86.dll` if `vrgamex86.dll` is not found
   - Configuration file is now `vrconfig.cfg`
   - Save game directory is now `vrsave<n>`
+- Ported a majority of platform specific code to SDL2
 - Now requires OpenGL 2.0 to run, even when not using VR mode
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
 
 Improvements:
-- Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
-- Added menu option for the (broken) aiming laser that has existed since 1.0
-- Added standalone option for adaptive vsync (disabled by default and currently for AMD video cards)
-- Oculus Latency Tester now has a dedicated option (disabled by default
-- Added preliminary support for position-tracked HMDs
-- Added experimental support for building against Regal
+- Move to SDL2 brings the following improvements:
+  - Significantly expanded controller support that no longer relies on Xinput
+  - More robust audio support with support for multiple audio APIs
+  - More robust display handling and brightness adjustment
+- Renderer improvements:
+  - Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
+  - Added standalone cvar for adaptive vsync (disabled by default and currently for AMD video cards)
+  - Shader-based antialiasing is now available game-wide
+  - Significant cleanup of video menu options
+  - Tuned defaults to more closely match stock Quake II
+  - Transitioned from ARB Assembly language shaders to GLSL shaders
+  - ~~Added experimental support for building against Regal~~ (going to get removed)
+- VR Improvements:
+  - Oculus Latency Tester support now has dedicated cvar
+  - Replaced bicubic distortion filtering option with bspline-weighted bilinear
+  - Added preliminary support for position-tracked HMDs
+  - Added preliminary support for SteamVR
+  - Added menu option for the (broken) aiming laser that has existed since 1.0
 - Brought back original Quake II railgun effect
 - Improved modern railgun effects and added Quake III style core + particle trail
-- Shader-based antialiasing is now available game-wide
-- Oculus Latency Tester now works with distortion disabed
-- Replaced bicubic distortion filtering option with bspline bilinear
-- Improved gamma ramp calculation and added more granular brightness options
 - Simplified various menus by removing unnecessary/esoteric menu items
-- Tuned defaults to more closely match stock Quake II
 
 Fixes:
 - Fixed incorrect parameters with emulated HD DK settings
@@ -35,18 +43,21 @@ Fixes:
 - No longer print messages related to being out of ammo when cycling weapons
 - Adaptive Vsync is disabled on AMD drivers to prevent display corruption
 - Fixed menus behaving incorrectly while in a demo
+- Oculus Latency Tester now works with distortion disabed
 
 Changes:
-- Refactored VR render path to better support future non-Oculus HMDs
-- Removed support for OpenGL mini drivers
+- Deprecation of platform-specific backends in favor of SDL2 backends.
 - Moved to using GLEW for standardized cross-platform OpenGL initialization
+- Moved to using VS2012 as minimum build environment
+- Start moving variables to explicitly sized types for future 64bit support
 - Significant cleanup of the renderer to remove pre-GL 2.0 extensions + cruft
-- Moved to using VS2012 as base platform
-- Moved to using Xinput 9.1.0 and eliminated need for xinput1_3.dll
-- Added mission pack game .dll source to the repo for future builds
+- Removed support for OpenGL mini drivers
+- Refactored VR render path to better support future non-Oculus HMDs
+- Added mission pack game .dll source to the repo for future builds (might split into separate repo/projects?)
 - Default FPS cap increased to 150fps for future HMD support
-- Replaced all ARB Assembly language shaders with GLSL shaders
 - Merged `vr_hud_bounce_mode` into `vr_hud_bounce`
+- Reduced default OVR motion prediction value
+- Changed default OVR distortion scale to scale to the nearest edge instead of the furthest edge
 - Removed software caustic effect and replaced `r_pixel_shader_warp` and `r_caustics` with `r_waterquality` 
 - Eliminated separate `vr_hud_bounce_mode` option and made it part of `vr_hud_bounce`
 - Renamed `vid_gamma` to `r_gamma` to avoid initializing with bad values
