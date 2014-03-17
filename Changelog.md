@@ -25,9 +25,10 @@ Improvements:
   - ~~Added experimental support for building against Regal~~ (going to get removed)
 - VR Improvements:
   - Oculus Latency Tester support now has dedicated cvar
-  - Replaced bicubic distortion filtering option with bspline-weighted bilinear
-  - Added preliminary support for position-tracked HMDs
-  - Added preliminary support for SteamVR
+  - Replaced OVR bicubic distortion filtering option with bspline-weighted bilinear
+  - Oculus render path now pre-computes the distortion and stores it in a texture
+  - Added ability to adjust Oculus distortion texture resolution
+  - Added support for SteamVR
   - Added menu option for the (broken) aiming laser that has existed since 1.0
 - Brought back original Quake II railgun effect
 - Improved modern railgun effects and added Quake III style core + particle trail
@@ -44,6 +45,7 @@ Fixes:
 - Adaptive Vsync is disabled on AMD drivers to prevent display corruption
 - Fixed menus behaving incorrectly while in a demo
 - Oculus Latency Tester now works with distortion disabed
+- Fix an issue that effected stereo separation when auto-IPD was enabled (may have existed in 1.3)
 
 Changes:
 - Deprecation of platform-specific backends in favor of SDL2 backends.
