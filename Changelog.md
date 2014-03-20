@@ -23,11 +23,11 @@ Improvements:
   - Tuned defaults to more closely match stock Quake II
   - Transitioned from ARB Assembly language shaders to GLSL shaders
 - VR Improvements:
+  - Support for SteamVR
   - Oculus Latency Tester support now has dedicated cvar
   - Replaced OVR bicubic distortion filtering option with bspline-weighted bilinear
   - Oculus render path now pre-computes the distortion and stores it in a texture
   - Added ability to adjust Oculus distortion texture resolution
-  - Added support for SteamVR
   - Added menu option for the (broken) aiming laser that has existed since 1.0
 - Brought back original Quake II railgun effect
 - Improved modern railgun effects and added Quake III style core + particle trail
