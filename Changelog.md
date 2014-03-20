@@ -43,8 +43,9 @@ Fixes:
 - No longer print messages related to being out of ammo when cycling weapons
 - Adaptive Vsync is disabled on AMD drivers to prevent display corruption
 - Fixed menus behaving incorrectly while in a demo
-- Oculus Latency Tester now works with distortion disabed
+- Oculus Latency Tester now works with distortion disabled
 - Fix an issue that effected stereo separation when auto-IPD was enabled (may have existed in 1.3)
+- Fix crashing on load screen related to null-pointer de-reference in the audio subsystem.
 
 Changes:
 - Deprecation of platform-specific backends in favor of SDL2 backends.
