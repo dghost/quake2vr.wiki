@@ -22,7 +22,6 @@ Improvements:
   - Significant cleanup of video menu options
   - Tuned defaults to more closely match stock Quake II
   - Transitioned from ARB Assembly language shaders to GLSL shaders
-  - ~~Added experimental support for building against Regal~~ (going to get removed)
 - VR Improvements:
   - Oculus Latency Tester support now has dedicated cvar
   - Replaced OVR bicubic distortion filtering option with bspline-weighted bilinear
