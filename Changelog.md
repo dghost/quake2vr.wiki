@@ -7,9 +7,9 @@ Major changes:
   - Configuration file is now `vrconfig.cfg`
   - Save game directory is now `vrsave<n>`
 - Ported a majority of platform specific code to SDL2
+- Replaced the audio subsystem with one derived from [Yamagi Quake II](http://www.yamagi.org/quake2/)
 - Now requires OpenGL 2.0 to run, even when not using VR mode
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
-- Replaced the audio subsystem with one derived from [Yamagi Quake II](http://www.yamagi.org/quake2/)
 
 Improvements:
 - Move to SDL2 brings the following improvements:
@@ -31,7 +31,7 @@ Improvements:
   - Added ability to adjust Oculus distortion texture resolution
   - Added menu option for the (broken) aiming laser that has existed since 1.0
 - Sound Improvements:
-  - Replaced the audio subsystem with a port from Yamagi Quake II
+  - Replaced the audio subsystem with a port from [Yamagi Quake II](http://www.yamagi.org/quake2/)
   - The new SDL2 backend is significantly more robust
   - Now includes OpenAL support and HRTF compatibility
   - Significantly enhanced OGG media playback
