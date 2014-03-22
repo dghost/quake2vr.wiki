@@ -9,6 +9,7 @@ Major changes:
 - Ported a majority of platform specific code to SDL2
 - Now requires OpenGL 2.0 to run, even when not using VR mode
 - Backported KMQuake II v0.20 Update 6 (see below for changes)
+- Replaced the audio subsystem with one derived from [Yamagi Quake II](http://www.yamagi.org/quake2/)
 
 Improvements:
 - Move to SDL2 brings the following improvements:
@@ -29,6 +30,11 @@ Improvements:
   - Oculus render path now pre-computes the distortion and stores it in a texture
   - Added ability to adjust Oculus distortion texture resolution
   - Added menu option for the (broken) aiming laser that has existed since 1.0
+- Sound Improvements:
+  - Replaced the audio subsystem with a port from Yamagi Quake II
+  - The new SDL2 backend is significantly more robust
+  - Now includes OpenAL support and HRTF compatibility
+  - Significantly enhanced OGG media playback
 - Brought back original Quake II railgun effect
 - Improved modern railgun effects and added Quake III style core + particle trail
 - Simplified various menus by removing unnecessary/esoteric menu items
@@ -63,6 +69,7 @@ Changes:
 - Removed software caustic effect and replaced `r_pixel_shader_warp` and `r_caustics` with `r_waterquality` 
 - Eliminated separate `vr_hud_bounce_mode` option and made it part of `vr_hud_bounce`
 - Renamed `vid_gamma` to `r_gamma` to avoid initializing with bad values
+- CD Audio support is deprecated in favor of ogg media playback
 
 Changes from KMQuake II v0.20 Update 6:
 - New `writeconfig` command
