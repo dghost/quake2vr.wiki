@@ -13,27 +13,26 @@ Major changes:
 
 Improvements:
 - Move to SDL2 brings the following improvements:
-  - Significantly expanded controller support that no longer relies on Xinput
+  - Significantly expanded controller support that no longer relies on Xinput, including support for:
+    - PS3/PS4 Controllers
+    - Ouya controllers
+    - Custom configurations via Steam
   - More robust audio support with support for multiple audio APIs
   - More robust display handling and brightness adjustment
 - Renderer improvements:
   - Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
-  - Added standalone cvar for adaptive vsync (disabled for AMD video cards due to display corruption issues)
-  - Shader-based antialiasing is now available game-wide
+  - Shader-based antialiasing is now available outside of VR mode
   - Significant cleanup of video menu options
   - Tuned defaults to more closely match stock Quake II
-  - Transitioned from ARB Assembly language shaders to GLSL shaders
 - VR Improvements:
-  - Support for SteamVR
-  - Oculus Latency Tester support now has dedicated cvar
-  - Replaced OVR bicubic distortion filtering option with bspline-weighted bilinear
-  - Oculus render path now pre-computes the distortion and stores it in a texture
-  - Added ability to adjust Oculus distortion texture resolution
+  - Proper crosshair support - VR mode now uses the game-wide crosshair!
   - Added menu option for the (broken) aiming laser that has existed since 1.0
+  - The HUD is now curved at a fixed depth to make it easier on the eyes.
+  - Support for SteamVR as a fallback if direct access to an Oculus Rift device is unavailable.
 - Sound Improvements:
   - Replaced the audio subsystem with a port from [Yamagi Quake II](http://www.yamagi.org/quake2/)
   - The new SDL2 backend is significantly more robust
-  - Now includes OpenAL support and HRTF compatibility
+  - Now includes OpenAL support and HRTF compatibility via [OpenAL Soft](http://kcat.strangesoft.net/openal.html)
   - Significantly enhanced OGG media playback
 - Brought back original Quake II railgun effect
 - Improved modern railgun effects and added Quake III style core + particle trail
@@ -60,15 +59,19 @@ Changes:
 - Start moving variables to explicitly sized types for future 64bit support
 - Significant cleanup of the renderer to remove pre-GL 2.0 extensions + cruft
 - Removed support for OpenGL mini drivers
-- Refactored VR render path to better support future non-Oculus HMDs
+- Added standalone cvar for adaptive vsync (disabled for AMD video cards due to display corruption issues)
+- Transitioned from ARB Assembly language shaders to GLSL shaders
 - Added mission pack game .dll source to the repo for future builds (might split into separate repo/projects?)
 - Default FPS cap increased to 150fps for future HMD support
 - Merged `vr_hud_bounce_mode` into `vr_hud_bounce`
+- OVR Latency Tester support now has dedicated cvar
+- Replaced OVR bicubic distortion filtering option with bspline-weighted bilinear
 - Reduced default OVR motion prediction value
+- OVR render path now pre-computes the distortion and stores it in a texture
+- Added ability to adjust OVR distortion texture resolution
 - Changed default OVR distortion scale to scale to the nearest edge instead of the furthest edge
 - Removed software caustic effect and replaced `r_pixel_shader_warp` and `r_caustics` with `r_waterquality` 
 - Eliminated separate `vr_hud_bounce_mode` option and made it part of `vr_hud_bounce`
-- Renamed `vid_gamma` to `r_gamma` to avoid initializing with bad values
 - CD Audio support is deprecated in favor of ogg media playback
 
 Changes from KMQuake II v0.20 Update 6:
