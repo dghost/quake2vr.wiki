@@ -53,10 +53,7 @@ Fixes:
 - Fix crashing on load screen related to null-pointer de-reference in the audio subsystem.
 
 Changes:
-- Deprecation of platform-specific backends in favor of SDL2 backends.
-- Moved to using GLEW for standardized cross-platform OpenGL initialization
-- Moved to using VS2012 as minimum build environment
-- Start moving variables to explicitly sized types for future 64bit support
+- Deprecation of platform-specific backends in favor of SDL2 and GLEW.
 - Significant cleanup of the renderer to remove pre-GL 2.0 extensions + cruft
 - Removed support for OpenGL mini drivers
 - Added standalone cvar for adaptive vsync (disabled for AMD video cards due to display corruption issues)
