@@ -16,11 +16,12 @@ Improvements:
   - Significantly expanded controller support that no longer relies on Xinput, including support for:
     - PS3/PS4 Controllers
     - Ouya controllers
-    - Custom configurations via Steam
+    - Custom configurations, both in configuration files and if launched via Steam
   - More robust audio support with support for multiple audio APIs
   - More robust display handling and brightness adjustment
 - Renderer improvements:
-  - Added support for GPU frame pacing to minimize input latency (`r_fencesync`)
+  - Added support for GPU frame pacing to minimize input latency (`r_fencesync 1`)
+  - Added support for late-frame scheduling (`r_fencesync 2`)
   - Shader-based antialiasing is now available outside of VR mode
   - Significant cleanup of video menu options
   - Tuned defaults to more closely match stock Quake II
@@ -29,6 +30,7 @@ Improvements:
   - Added menu option for the (broken) aiming laser that has existed since 1.0
   - The HUD is now curved at a fixed depth to make it easier on the eyes.
   - Support for SteamVR as a fallback if direct access to an Oculus Rift device is unavailable.
+  - The OVR latency tester now automatically sets the in-game motion prediction to it's result.
 - Sound Improvements:
   - Replaced the audio subsystem with a port from [Yamagi Quake II](http://www.yamagi.org/quake2/)
   - The new SDL2 backend is significantly more robust
@@ -51,6 +53,9 @@ Fixes:
 - Oculus Latency Tester now works with distortion disabled
 - Fix an issue that effected stereo separation when auto-IPD was enabled (may have existed in 1.3)
 - Fix crashing on load screen related to null-pointer de-reference in the audio subsystem.
+- Fixed an issue where the menu could get stuck on a load screen.
+- Fixed the Plasma Beam not rendering correctly in VR mode
+- Fixed surface subdivision that would cause seams to appear if applying water warping
 
 Changes:
 - Deprecation of platform-specific backends in favor of SDL2 and GLEW.
