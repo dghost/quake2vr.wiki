@@ -85,3 +85,8 @@ Mode | Description
 - `cl_forwardspeed` - Sets the maximum forward player movement speed when walking. Default is 200.
 - `cl_sidespeed` - Sets the maximum sideways player movement speed when walking. Default is 200.
 - `cl_upspeed` - Sets the maximum up/down player movement speed when walking. Default is 200.
+- `vid_width` - Sets the horizontal resolution of the window. Default is 1280.
+- `vid_height` - Sets the vertical resolution of the window. Default is 800.
+- `vid_gamma` - Sets the brightness. Default is 1.4.
+- `vid_fullscreen` - Enabled or disables fullscreen mode. Default is 1.
+- `vid_refresh` - Sets the video refresh rate. Default is 0 (automatic).
