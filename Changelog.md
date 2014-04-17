@@ -1,4 +1,4 @@
-####Version 2.0.0 (Draft)
+####Version 1.9.0 (Draft)
 Major changes:
 - Moved to Q2VR naming scheme for all files
   - Executable is now `quake2vr.exe`
@@ -33,7 +33,7 @@ Improvements:
   - The OVR latency tester now automatically sets the in-game motion prediction to it's result.
 - Sound Improvements:
   - Replaced the audio subsystem with a port from [Yamagi Quake II](http://www.yamagi.org/quake2/)
-  - The new SDL2 backend is significantly more robust
+  - The new SDL2 backend is significantly more robust and supports multiple audio APIs
   - Now includes OpenAL support and HRTF compatibility via [OpenAL Soft](http://kcat.strangesoft.net/openal.html)
   - Significantly enhanced OGG media playback
 - Brought back original Quake II railgun effect
