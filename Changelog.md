@@ -25,6 +25,9 @@ Improvements:
   - Shader-based antialiasing is now available outside of VR mode
   - Significant cleanup of video menu options
   - Tuned defaults to more closely match stock Quake II
+  - Added blur post-processing effects
+    - Added to effects that cause the full screen to be color blended
+    - If the game is paused (in menu, console, etc) it blurs the view
 - VR Improvements:
   - Proper crosshair support - VR mode now uses the game-wide crosshair!
   - Added menu option for the (broken) aiming laser that has existed since 1.0
@@ -56,6 +59,7 @@ Fixes:
 - Fixed an issue where the menu could get stuck on a load screen.
 - Fixed the Plasma Beam not rendering correctly in VR mode
 - Fixed surface subdivision that would cause seams to appear if applying water warping
+- Fixed an issue where input could be applied to VR mode while in a menu or at the console
 
 Changes:
 - Deprecation of platform-specific backends in favor of SDL2 and GLEW.
