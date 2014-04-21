@@ -1,3 +1,5 @@
+A mostly accurate list of Quake II VR specific console commands and variables.
+
 ###Virtual Reality
 
 #### Commands:
