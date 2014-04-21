@@ -37,35 +37,46 @@ Mode | Description
 - `vr_hud_depth` - Sets the projected depth of the HUD and all 2D UI elements. Minimum is 0.25, maximum is 250. Default is 0.5. Units are approximately meters.
 - `vr_hud_fov` - Sets the horizontal field of view of the HUD. Default is 65 degrees.
 - `vr_hud_transparency` - Enables or disables transparency on the 2D UI elements. Default is enabled, set to 0 to disable.
+- `vr_hud_segments` - Sets the number of segments used to generate the HUD curve. 
 
 ##### VR Properties
 
+- `vr_aimlaser` - Enables the aiming laser.
+- `vr_autofov` - Sets whether to use the HMD provided FOV or the Quake 2 default FOV.
+- `vr_autofov_scale` - Allows manual adjustment of the FOV. Default is 1.0 (no scaling), minimum is 0.5, maximum is 2.0. 
 - `vr_autoipd` - Enables use of HMD provided inter-pupillary distance. Default is enabled, set to 0 to use value of `vr_ipd` instead.
-- `vr_fov_scale` - Allows manual adjustment of the FOV. Default is 1.0 (no scaling), minimum is 0.5, maximum is 2.0. 
 - `vr_ipd` - Set the custom inter-pupillary distance in millimeters. Requires `vr_autoipd` to be disabled to take effect. Default is the value provided by your HMD.
 - `vr_neckmodel` - Enables or disables the head/neck model. Default is enabled, set to 0 to disable.
 - `vr_neckmodel_forward` - Sets the forward distance from the spine to the eyes in meters. Default is 0.09 meters.
 - `vr_neckmodel_up` - Sets the vertical length of the neck in meters. Default is 0.232 meters.
 - `vr_viewmove` - Sets player movement to follow the view direction instead of the aim direction. Default is disabled, set to 1 to enable.
+- `vr_chromatic` - Enables or disables chromatic aberration correction if available.
+- `vr_prediction` - Sets the preferred motion prediction value if available.
 
 ##### System
 
 - `vr_autoenable` - Automatically enable the Rift when possible.
 - `vr_nosleep` - Prevents yielding while waiting to improve performance. Default is enabled, set to 0 to disable.
-- `vr_antialias` - Enables antialiasing support. Default is disabled, and a value of 1 enables 2xFSAA by doubling the back-buffer resolution.
+- `vr_hmdstring` - String containing the current HMD type
 
-##### Oculus Rift Specific
+#####Oculus Rift Specific
 
 - `vr_ovr_autolensdistance` - Enables using the libOVR provided lens separation distance. Enabled by default, set to 0 to use the value of `vr_ovr_lensdistance` instead.
 - `vr_ovr_autoscale` - Enables auto-calculating the distortion scale factor. Setting it to a value of 0 uses the value of `vr_ovr_scale`, a value of 1 scales the view to the closest screen edge, and a value of 2 scales to the furthest screen edge. Default is a value of 2.
-- `vr_ovr_bicubic` - Enables or disables bicubic filtering in the distortion shader. Default is enabled, set to 0 to disable.
-- `vr_ovr_chromatic` - Enables or disables chromatic aberration correction. Default is enabled, set to 0 to disable.
+- `vr_ovr_filtermode ` - Enables or disables bspline bilinear filtering in the distortion shader. Default is enabled, set to 0 to disable.
 - `vr_ovr_debug` - Enables a debug mode that force enables Oculus Rift support even if the device fails. Default is disabled, set to 1 to provide emulated DK1 support and 2 to provide emulated DK HD support.
-- `vr_ovr_distortion` - Enables or disables distortion shader. Default is enabled, set to 0 to disable.
+- `vr_ovr_distortion` - Sets the quality of distortion to use or disables it entirely. Default is to use a distortion texture at the resolution of the HMD.
 - `vr_ovr_driftcorrection` - Enables or disables magnetic drift correction. If available it will use the calibration information set in your user profile, otherwise it will perform an automatic calibration. Default is enabled, set to 1 to enable.
+- `vr_ovr_enable` - Chooses whether to enable or disable Oculus Rift support. Enabled by default.
+- `vr_ovr_latencytester` - Enable or disable support for the Oculus latency tester. This is enabled if available on startup, and not saved on exit. 
 - `vr_ovr_lensdistance` - Sets a custom lens separation distance in mm. `vr_ovr_autolensdistance` must be disabled for this to take effect. Default is the libOVR provided value.
-- `vr_ovr_prediction` - Sets the amount of time used for motion prediction. Set to zero to disable, maximum time is 75ms. Default is 40ms.
 - `vr_ovr_scale` - Sets a custom distortion compensation scaling factor. `vr_ovr_autoscale` must be disabled for this to take effect. Values between 1.0 and 2.0 inclusive are valid.
+- `vr_ovr_supersample` - Allow additional scaling of the back buffer.
+
+#####SteamVR Specific
+- `vr_svr_debug` - Enables or disables debug rendering. Disabled by default, shouldn't be use.
+- `vr_svr_distortion` - Sets the quality/resolution of the distortion, or disables it entirely.
+- `vr_svr_enable` - Enables or disables support for SteamVR HMD's. Enabled by default.
 
 ###Controls
 
