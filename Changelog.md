@@ -1,20 +1,22 @@
 ####Version 1.9.1 (Pre-release)
 Major changes:
 - Updated to libovr 0.3.2
-  - Now supports time warping
+  - Now supports time warping (`vr_ovr_timewarp`)
+  - Now supports automatic motion prediction (`vr_ovr_autoprediction`)
   - Now uses geometry based distortion
-  - Now supports automatic motion prediction
-  - Loses support for custom lens separation distance, latency tester, and other custom settings
+  - No longer supports custom lens separation distance and other customizations
+  - Latency tester support is broken for the time being and may be removed later
 - Renderer improvements
-  - Adds support for sRGB framebuffer + software gamma adjustment
-  - No longer adjusts display brightness unless absolutely necessary
+  - Adds support for sRGB framebuffer (`vid_srgb`)
+  - `vid_gamma` deprecated in favor of `vid_brightness`
+  - Uses software gamma adjustment instead of adjusting display gamma when possible
   - Deprecates old bloom effect
   - Uses new render pipeline that adds post-processing effects and is more consistent between VR/non-VR
-  - Supports new blur and bloom effects
-  - Adds support for FXAA and FXAA FSS (not recommended in VR mode with DK1)
+  - Supports new blur (`r_blur`) and bloom (`r_bloom`) effects
+  - Adds support for FXAA (`r_antialias 2`) and FXAA FSS (`r_antialias 3`) (not recommended for DK1)
   - Generally better performing
 - Better integration of OpenAL-MOB
-  - Allows enabling/disabling HRTFs at runtime
+  - Allows enabling/disabling HRTFs at runtime (`al_hrtf`)
   - No longer depends on OpenAL Soft configuration to be properly set
 - HUD in VR mode is now more curved
 
