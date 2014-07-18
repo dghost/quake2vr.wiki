@@ -1,4 +1,4 @@
-####Version 2.0.0 (Draft)
+####Version 1.9.1 (Pre-release)
 Major changes:
 - Updated to libovr 0.3.2
   - Now supports time warping
