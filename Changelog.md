@@ -1,4 +1,25 @@
-####Version 1.9.0 (Draft)
+####Version 2.0.0 (Draft)
+Major changes:
+- Updated to libovr 0.3.2
+  - Now supports time warping
+  - Now uses geometry based distortion
+  - Now supports automatic motion prediction
+  - Loses support for custom lens separation distance, latency tester, and other custom settings
+- Renderer improvements
+  - Adds support for sRGB framebuffer + software gamma adjustment
+  - No longer adjusts display brightness unless absolutely necessary
+  - Deprecates old bloom effect
+  - Uses new render pipeline that adds post-processing effects and is more consistent between VR/non-VR
+  - Supports new blur and bloom effects
+  - Adds support for FXAA and FXAA FSS (not recommended in VR mode with DK1)
+  - Generally better performing
+- Better integration of OpenAL-MOB
+  - Allows enabling/disabling HRTFs at runtime
+  - No longer depends on OpenAL Soft configuration to be properly set
+- HUD in VR mode is now more curved
+
+
+####Version 1.9.0 (Pre-release)
 Major changes:
 - Moved to Q2VR naming scheme for all files
   - Executable is now `quake2vr.exe`
