@@ -1,3 +1,15 @@
+####Version 1.9.2 (Pre-release)
+Major changes:
+- VR mode now supports position tracking (`vr_positiontracking`)
+- Updated to libovr 0.4.0 + adds support for DK2
+  - **Note:** Direct HMD mode is currently **broken** - use extended desktop mode for the time being.
+  - Extended desktop mode requires setting the Rift as the primary/only display to avoid Vsync issues.
+  - DK1 + Latency Tester support works again
+  - Added low persistence support for DK2+ HMDs (`vr_ovr_lowpersistence`)
+  - Added luminance overdrive option for DK2+ HMDs (`vr_ovr_lumoverdrive`)
+  - Added DK2 smearing prevention hack (`vr_ovr_dk2_color_hack`)
+- Updated Steamworks API to 1.30
+
 ####Version 1.9.1 (Pre-release)
 Major changes:
 - Updated to libovr 0.3.2
