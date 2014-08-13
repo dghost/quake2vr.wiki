@@ -12,8 +12,9 @@ Major changes:
 New features:
 - Can now adjust the walking speed in VR mode using `vr_walkspeed`.
     - Walking speed is calculating by multiplying the default walking speed by the value of `vr_walkspeed`.
+    - Does not adjust run speed at all (still 2x baseline walk speed).
     - Supports a minimum (0.25) of 25% and a maximum (1.5) of 150% of the original.
-    - Option also added to the VR menu that allows adjustment from 0.25 to 1.5.
+    - Option also added to the VR menu that allows adjustment from 0.5 to 1.5.
 - Can now adjust the VR mode HUD resolution (`vr_hud_width` and `vr_hud_height`).
     - UI will be added at a later date.
 - Add ability to designate a Rift to use by setting `vr_ovr_device`.
