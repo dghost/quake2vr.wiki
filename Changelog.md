@@ -10,6 +10,7 @@ Major changes:
     - Can be disabled using the `vr_force_fullscreen 0` cvar followed by `vid_restart`.
 - Now default to GPU frame pacing to be disabled and a larger HUD size.
     - Won't take effect unless you reset screen and video configurations.
+- Shuffle menu options for clarity. Aiming laser is now under main VR menu, custom FOV setting is now under advanced.
 - Update to libovr 0.4.1
 
 New features:
