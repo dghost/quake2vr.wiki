@@ -1,3 +1,16 @@
+####Version 1.9.4 (Pre-release)
+Major changes:
+- Now defaults to forcing native resolution for HMD in VR mode
+    - Can be disabled by setting `vr_force_resolution` to 0
+
+New features:
+- An option to adjust the HUD resolution has been added to the VR Advanced menu
+- An option to set if fullscreen uses a borderless menu or not to the Advanced Video menu
+
+Bug fixes:
+- Oculus backend properly respects resolution option again
+- Fix for menu background alpha/brightness different when not in a game
+
 ####Version 1.9.3 (Pre-release)
 Major changes:
 - Now use a fullscreen window at the current desktop resolution for fullscreen.
