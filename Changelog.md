@@ -1,11 +1,16 @@
-####Version 1.9.4 (Pre-release)
+####Nightly (Draft)
 Major changes:
 - Now defaults to forcing native resolution for HMD in VR mode
     - Can be disabled by setting `vr_force_resolution` to 0
+- Experimental fake side-by-side 3D support. I don't have a 3D TV to test this with, so YMMV.
+    - Enabled with `r_stereo`
+    - Separation adjusted with `r_stereo_separation`
+    - Support for 3D Vision/etc may come later
 
 New features:
 - An option to adjust the HUD resolution has been added to the VR Advanced menu
 - An option to set if fullscreen uses a borderless menu or not to the Advanced Video menu
+- Adds support for S3/DX texture compression - adjusted with `r_s3tc`
 
 Bug fixes:
 - Oculus backend properly respects resolution option again
