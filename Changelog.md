@@ -15,6 +15,9 @@ New features:
 Bug fixes:
 - Oculus backend properly respects resolution option again
 - Fix for menu background alpha/brightness different when not in a game
+- Fixed DK2 luminance overdrive not sampling correct pixels
+- Fix issues with DK2 latency tester support, however it only works on debug devices (SDK bug?)
+
 
 ####Version 1.9.3 (Pre-release)
 Major changes:
