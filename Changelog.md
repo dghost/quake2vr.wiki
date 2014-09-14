@@ -1,11 +1,14 @@
 ####Nightly (Draft)
 Major changes:
-- Now defaults to forcing native resolution for HMD in VR mode
-    - Can be disabled by setting `vr_force_resolution` to 0
+- Now supports forcing native resolution for HMD in VR mode
+    - Can be enabled by setting `vr_force_resolution 1`
 - Experimental fake side-by-side 3D support. I don't have a 3D TV to test this with, so YMMV.
     - Enabled with `r_stereo`
     - Separation adjusted with `r_stereo_separation`
     - Support for 3D Vision/etc may come later
+- Support toggling vignette fade for Oculus Rift
+    - Fade is now disabled by default to improve FOV
+    - Can be re-enabled using `vr_ovr_distortion_fade 1`
 
 New features:
 - An option to adjust the HUD resolution has been added to the VR Advanced menu
@@ -13,7 +16,7 @@ New features:
 - Adds support for S3/DX texture compression - adjusted with `r_s3tc`
 
 Bug fixes:
-- Oculus backend properly respects resolution option again
+- Oculus render backend properly scales backbuffer resolution based on screen resolution
 - Fix for menu background alpha/brightness different when not in a game
 - Fixed DK2 luminance overdrive not sampling correct pixels
 - Fix issues with DK2 latency tester support, however it only works on debug devices (SDK bug?)
