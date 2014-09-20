@@ -1,7 +1,7 @@
 ####Nightly (Draft)
 Major changes:
 - Now supports forcing native resolution for HMD in VR mode
-    - Can be enabled by setting `vr_force_resolution 1`
+    - Can be enabled by setting `vr_force_resolution 1` or through the VR Advanced menu
 - Experimental fake side-by-side 3D support. I don't have a 3D TV to test this with, so YMMV.
     - Enabled with `r_stereo`
     - Separation adjusted with `r_stereo_separation`
@@ -9,18 +9,25 @@ Major changes:
 - Support toggling vignette fade for Oculus Rift
     - Fade is now disabled by default to improve FOV
     - Can be re-enabled using `vr_ovr_distortion_fade 1`
+- Disabled advanced rendering options under Intel GPUs to boost base performance for DK2
+    - Texture compression support is disabled (hurts performance in testing)
+    - Bloom and Blur are both disabled
+    - Explicit GPU sychronization is disabled
+    - Tested on an Intel HD 5100 GPU to get > 75FPS typically at 1920x1080p (DK2 native)
 
 New features:
 - An option to adjust the HUD resolution has been added to the VR Advanced menu
-- An option to set if fullscreen uses a borderless menu or not to the Advanced Video menu
-- Adds support for S3/DX texture compression - adjusted with `r_s3tc`
-
+- An option to set if fullscreen uses a fullscreen desktop window or not to the Advanced Video menu
+- Adds support for S3/DX texture compression - adjusted with `r_s3tc` or through Video option
+- Options to force fullscreen mode during VR under VR->Advanced
+ 
 Bug fixes:
 - Oculus render backend properly scales backbuffer resolution based on screen resolution
-- Fix for menu background alpha/brightness different when not in a game
+- Fix for menu background alpha/brightness difference when not in a game
 - Fixed DK2 luminance overdrive not sampling correct pixels
 - Fix issues with DK2 latency tester support, however it only works on debug devices (SDK bug?)
-
+- Fix issues with window creation and positioning when Windows DPI scaling is enabled
+- Fix crashes on Intel GPUs when Windows DPI scaling is enabled
 
 ####Version 1.9.3 (Pre-release)
 Major changes:
