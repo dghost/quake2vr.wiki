@@ -8,13 +8,14 @@
 
 ##### Building binaries - Linux
 For Ubuntu:
-'''
+
+```
 sudo apt-get install cmake libglew-dev libsdl2-dev libvorbis-dev libogg-dev libz-dev libjpeg-dev mesa-common-dev
 git clone https://github.com/q2vr/quake2vr.git quake2vr
 cd quake2vr/
 cmake ./
 make -j4
-'''
+```
 
 ##### Building game data files
 1. Compress the contents of `misc\vrquake2.pk3\` into a .zip file
