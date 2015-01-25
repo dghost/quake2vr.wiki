@@ -1,11 +1,21 @@
 ####Nightly (Draft)
 Major changes:
+- Support for both Linux and OS X
+- New game save format
+    - Backport of the Yamagi Quake II save game system
+    - Instead of saving pointers to functions, it saves function names
+    - Provides resiliency against changes in memory layout changes
+    - Old save games will not work with the next release 
 - Now supports forcing native resolution for HMD in VR mode
     - Can be enabled by setting `vr_force_resolution 1` or through the VR Advanced menu
 - Experimental fake side-by-side 3D support. I don't have a 3D TV to test this with, so YMMV.
     - Enabled with `r_stereo`
     - Separation adjusted with `r_stereo_separation`
     - Support for 3D Vision/etc may come later
+- Add desaturation effect when position tracking is lost
+    - Will start to desaturate the view when it approaches the edges of the camera frustum
+    - Will start to desaturate the view when the Oculus Rift is turned away from the camera
+    - Controlled with `vr_ovr_trackingloss`
 - Support toggling vignette fade for Oculus Rift
     - Fade is now disabled by default to improve FOV
     - Can be re-enabled using `vr_ovr_distortion_fade 1`
@@ -14,13 +24,18 @@ Major changes:
     - Bloom and Blur are both disabled
     - Explicit GPU sychronization is disabled
     - Tested on an Intel HD 5100 GPU to get > 75FPS typically at 1920x1080p (DK2 native)
+- Remove dependencies on libjpeg and libvorbis (using stb_image and stb_vorbis instead)
+- Updated game controller support database
 
 New features:
 - An option to adjust the HUD resolution has been added to the VR Advanced menu
 - An option to set if fullscreen uses a fullscreen desktop window or not to the Advanced Video menu
-- Adds support for S3/DX texture compression - adjusted with `r_s3tc` or through Video option
+- Adds support for S3TC/BPTC texture compression - adjusted with `r_texture_compression` or through Video option
 - Options to force fullscreen mode during VR under VR->Advanced
- 
+- Add ability to fix the HUD in the direction of aim
+- Add ability to load PNGs
+- Screenshots are now saved as PNGs
+
 Bug fixes:
 - Oculus render backend properly scales backbuffer resolution based on screen resolution
 - Fix for menu background alpha/brightness difference when not in a game
@@ -28,6 +43,9 @@ Bug fixes:
 - Fix issues with DK2 latency tester support, however it only works on debug devices (SDK bug?)
 - Fix issues with window creation and positioning when Windows DPI scaling is enabled
 - Fix crashes on Intel GPUs when Windows DPI scaling is enabled
+- Fix bugs in saving screenshots when sRGB mode is enabled
+- Improved CPU detection
+- Improve isolation of SteamVR support 
 
 ####Version 1.9.3 (Pre-release)
 Major changes:
