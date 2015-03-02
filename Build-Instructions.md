@@ -10,12 +10,14 @@
 For Ubuntu:
 
 ```
-sudo apt-get install cmake libglew-dev libsdl2-dev libvorbis-dev libogg-dev libz-dev libjpeg-dev mesa-common-dev
+sudo apt-get install cmake libglew-dev libsdl2-dev libz-dev mesa-common-dev
 git clone https://github.com/q2vr/quake2vr.git quake2vr
 cd quake2vr/
 cmake ./
 make -j4
 ```
+
+This will, by default, build it so that it attempts to dynamically load libovr. If you want to statically link to it, unzip the SDK into external/OculusSDK and re-run cmake. It should find and configure itself accordingly.
 
 ##### Building game data files
 1. Compress the contents of `misc\vrquake2.pk3\` into a .zip file
