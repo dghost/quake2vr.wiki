@@ -1,4 +1,4 @@
-####Nightly (Draft)
+#### Nightly (Draft)
 Major changes:
 - Support for both Linux and OS X
 - New game save format
@@ -47,7 +47,7 @@ Bug fixes:
 - Improved CPU detection
 - Improve isolation of SteamVR support 
 
-####Version 1.9.3 (Pre-release)
+#### Version 1.9.3 (Pre-release)
 Major changes:
 - Now use a fullscreen window at the current desktop resolution for fullscreen.
     - Should be more robust than triggering a display mode change.
@@ -90,7 +90,7 @@ Bug fixes:
 - Fix issue where debug OVR HMDs were not working correctly.
 
 
-####Version 1.9.2 (Pre-release)
+#### Version 1.9.2 (Pre-release)
 Major changes:
 - VR mode now supports position tracking (`vr_positiontracking`)
 - Updated to libovr 0.4.0 + adds support for DK2
@@ -102,7 +102,7 @@ Major changes:
   - Added DK2 smearing prevention hack (`vr_ovr_dk2_color_hack`)
 - Updated Steamworks API to 1.30
 
-####Version 1.9.1 (Pre-release)
+#### Version 1.9.1 (Pre-release)
 Major changes:
 - Updated to libovr 0.3.2
   - Now supports time warping (`vr_ovr_timewarp`)
@@ -125,7 +125,7 @@ Major changes:
 - HUD in VR mode is now more curved
 
 
-####Version 1.9.0 (Pre-release)
+#### Version 1.9.0 (Pre-release)
 Major changes:
 - Moved to Q2VR naming scheme for all files
   - Executable is now `quake2vr.exe`
@@ -222,7 +222,7 @@ Changes from KMQuake II v0.20 Update 6:
 - Downsample save game screenshots to nearest power of two
 - Better bloom defaults
 
-####Version 1.3.1
+#### Version 1.3.1
 New features:
 - Added option to disable use of auto-calculated FOV
 - Added lower sensitivity options for the Xbox 360 controllers
@@ -240,7 +240,7 @@ Changes:
 - Updated 4x FSAA
 - Tweaked defaults
 
-####Version 1.3
+#### Version 1.3
 Note: For this release I had to make changes to how I packaged both the releases and the extras package. It shouldn't cause problems, but if it does I recommend setting up a clean install.
 
 New features:
@@ -283,7 +283,7 @@ Changes:
 - Removed dead code related to Windows 9x, Solaris, and DEC Alpha
 - Started renaming RiftQuake II -> Quake II VR
 
-####Version 1.2.1
+#### Version 1.2.1
 Fixes:
 - Fixed issue with head/neck model that could let you see through walls at oblique angles.
 - Moved aim modes 1/3/5/6/7 to common code path.
@@ -291,7 +291,7 @@ Fixes:
 - Aim mode 3 now lets the weapon return to center before mouse input affects view.
 - Switching aim modes no longer messes up controls
 
-####Version 1.2
+#### Version 1.2
 New features:
 - Added a [simple head/neck model](http://www.youtube.com/watch?v=slTZtK_lj5w) to make up for the Rift's lack of position tracking.
     - Enable or disable with `vr_neckmodel`. Enabled by default, setting it to 0 disables it.
@@ -326,7 +326,7 @@ Changes:
 - HUD bouncing now uses spherical interpolation for more accuracy.
 - HMD interface has been refactored to make it easier to add support for other HMD's.
 
-####Version 1.1
+#### Version 1.1
 New features:
 - Added manual FOV adjustment through `vr_fov_scale`
 - Added the ability to set movement relative to view direction instead of aim direction through `vr_viewmove`
@@ -341,5 +341,5 @@ Fixes/changes:
 - Escape now always cancels cinematics
 - Using the console or the menu no longer pauses gameplay (allows head tracking for scene to prevent nausea)
 
-####Version 1.0
+#### Version 1.0
 Initial release.
