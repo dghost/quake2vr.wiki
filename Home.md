@@ -1,8 +1,10 @@
+**Note: this repository is no longer actively maintained and has been archived. This wiki exists only for reference purposes.**
+
 This is a Quake II engine mod to add full support for the Oculus Rift. 
 
 This mod is a fork of [KMQuake II](http://www.markshan.com/knightmare/) and incorporates work from [RiftQuake](https://github.com/phoboslab/Quakespasm-Rift/). A detailed change log can be found [in the wiki](https://github.com/dghost/Quake2VR/wiki/Changelog).
 
-####Requirements:
+#### Requirements:
 - Full version of [Quake II](http://store.steampowered.com/app/2320/)
 - Windows Vista or higher
 - Video card that supports OpenGL 2.0
@@ -10,17 +12,17 @@ This mod is a fork of [KMQuake II](http://www.markshan.com/knightmare/) and inco
   - Video card must support EXT_framebuffer_object and EXT_packed_depth_stencil
   - Compatible HMD
 
-####Downloads:
+#### Downloads:
 - Playable shareware Quake II VR package (43MB): [Download 1](http://dgho.st/aK2e) [Download 2](https://docs.google.com/uc?export=download&id=0B3vzoY9q6d-wQ1BSTnltb0lnZVU)
 - Quake II VR Binaries package (10MB): [Download 1](http://dgho.st/eXN0) [Download 2](https://docs.google.com/uc?export=download&id=0B3vzoY9q6d-wUmkwdHp2eFl6cUk)
 - Optional extras - HD textures, mission pack support (431MB): [Download 1](http://dgho.st/aVgl) [Download 2](https://docs.google.com/uc?export=download&id=0B3vzoY9q6d-wQ3BaQTNkUmhIYU0)
 
-####Shareware Instructions:
+#### Shareware Instructions:
 1. Download the shareware package and unzip it to your preferred directory.
 2. Optionally download the high resolution texture package and unzip it to the same folder.
 3. Run `kmquake2`.
 
-####Full Version Instructions:
+#### Full Version Instructions:
 1. Download binary or shareware package and unzip it to your preferred directory.
 2. Optionally download the high resolution texture package and unzip it to the same folder.
 3. Copy the following files from your Quake II `baseq2` folder into the new `baseq2` folder:
@@ -39,7 +41,7 @@ If your Oculus Rift is connected and powered on it will enable support automatic
 
 As this is based on KMQuake II, it supports a large selection of advanced graphical settings and add-on's. I am mirroring a package with Jim Waurzyniak's high resolution texture pack and I highly recommend turning on some of the advanced video options, but if you want a relatively pure experience the defaults settings work very well.
 
-####Acknowledgements:
+#### Acknowledgements:
 
 Thanks go out to:
 
