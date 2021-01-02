@@ -1,4 +1,4 @@
-####Frequently Asked Questions
+#### Frequently Asked Questions
 
 ##### Help, I'm trying to use Q2VR with FreePIE, but I can't get head tracking to work!
 
