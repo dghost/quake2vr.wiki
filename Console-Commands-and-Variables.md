@@ -1,6 +1,6 @@
 A mostly accurate list of Quake II VR specific console commands and variables.
 
-###Virtual Reality
+### Virtual Reality
 
 #### Commands:
 You can access the console at any time using the ~ key and use the following commands:
@@ -59,7 +59,7 @@ Mode | Description
 - `vr_nosleep` - Prevents yielding while waiting to improve performance. Default is enabled, set to 0 to disable.
 - `vr_hmdstring` - String containing the current HMD type
 
-#####Oculus Rift Specific
+##### Oculus Rift Specific
 
 - `vr_ovr_autolensdistance` - Enables using the libOVR provided lens separation distance. Enabled by default, set to 0 to use the value of `vr_ovr_lensdistance` instead.
 - `vr_ovr_autoscale` - Enables auto-calculating the distortion scale factor. Setting it to a value of 0 uses the value of `vr_ovr_scale`, a value of 1 scales the view to the closest screen edge, and a value of 2 scales to the furthest screen edge. Default is a value of 2.
@@ -73,12 +73,12 @@ Mode | Description
 - `vr_ovr_scale` - Sets a custom distortion compensation scaling factor. `vr_ovr_autoscale` must be disabled for this to take effect. Values between 1.0 and 2.0 inclusive are valid.
 - `vr_ovr_supersample` - Allow additional scaling of the back buffer.
 
-#####SteamVR Specific
+##### SteamVR Specific
 - `vr_svr_debug` - Enables or disables debug rendering. Disabled by default, shouldn't be use.
 - `vr_svr_distortion` - Sets the quality/resolution of the distortion, or disables it entirely.
 - `vr_svr_enable` - Enables or disables support for SteamVR HMD's. Enabled by default.
 
-###Controls
+### Controls
 
 - `m_pitch` - Sets the vertical look speed for the mouse. Set to a negative number to invert y-axis of the mouse, joystick and Xbox 360 Controller. Default is 0.022.
 - `cl_pitchspeed` - Sets the maximum vertical view movement speed. Default is 150.
@@ -87,7 +87,7 @@ Mode | Description
 - `cl_sidespeed` - Sets the maximum sideways player movement speed when walking. Default is 200.
 - `cl_upspeed` - Sets the maximum up/down player movement speed when walking. Default is 200.
 
-####Gamepad Support
+#### Gamepad Support
 - `in_initgamepad`
 - `gamepad_stick_mode` - Sets which thumb stick layout to use. Default is 0, which uses left stick move and right stick view, and set to 1 to swap.
 - `gamepad_stick_toggle` - Enables thumb stick presses toggling the associated action. Default is 0, set to 1 to enable.
@@ -95,11 +95,11 @@ Mode | Description
 - `gamepad_pitch_sensitivity ` - Sets the vertical look sensitivity. Can be set from 1.0 to 4.0, with a default of 1.75.
 - `gamepad_yaw_sensitivity` - Sets the horizontal look sensitivity. Can be set from 1.0 to 4.0, with a default of 1.75.
 
-###Gameplay
+### Gameplay
 - `hand` - Sets the hand that the player holds the weapon in. Default is 0, which is right handed, but also supports 1 (left handed) and 2 (no view weapon).
 - `gun_z` - Adjusts the distance from the player that the view model is drawn at. Default is 0, negative values are closer, positive values are further.
 
-###Video/Renderer
+### Video/Renderer
 - `vid_width` - Sets the horizontal resolution of the window. Default is 1280.
 - `vid_height` - Sets the vertical resolution of the window. Default is 800.
 - `vid_gamma` - Sets the brightness. Default is 1.4.
@@ -111,11 +111,11 @@ Mode | Description
 - `r_flashblur`
 - `r_waterquality`
 
-###Audio
+### Audio
 
-####Generic
+#### Generic
 
-#####Variables
+##### Variables
 - `s_initsound`
 - `s_volume`
 - `s_khz`
@@ -125,34 +125,34 @@ Mode | Description
 - `s_testsound`
 - `s_ambient`
 
-#####Commands
+##### Commands
 - `play`
 - `stopsound`
 - `soundlist`
 - `soundinfo`
 
-####OpenAL Audio
+#### OpenAL Audio
 - `al_driver`
 - `al_device`
 - `s_openal_maxgain`
 
 
-####SDL Audio
+#### SDL Audio
 - `sndbits`
 - `s_khz`
 - `sndchannels`
 - `s_sdldriver`
 
-####Ogg Playback
+#### Ogg Playback
 
-#####Variables
+##### Variables
 - `ogg_autoplay`
 - `ogg_check`
 - `ogg_playlist`
 - `ogg_sequence`
 - `ogg_volume`
 
-#####Commands
+##### Commands
 - `ogg_init`
 - `ogg_shutdown`
 - `ogg_list`
